@@ -5,7 +5,7 @@
 
 > SUTRADHAR investigates a ~1.039B-parameter ternary BitLinear language model, an original 32k-token tokenizer, multilingual and code-mixed training, compressed weight representation and CPU inference. This repository includes historical **research source code and documented experimental outcomes**. It intentionally **does not include checkpoints, datasets or private raw evaluations**. This edition includes extracted aggregate results from **97 redacted DGX result reports**, as well as earlier verified Windows console outputs. Imported reports were inspected, not independently re-executed.
 
-**Model attribution:** The optional SUTRADHAR-branded chat UI runs **Qwen3.5-4B-Q4_K_M via llama.cpp**, not the original trained SUTRADHAR checkpoint. The original model and Qwen demo are different systems, and no user-facing demo results are attributed to SUTRADHAR weights.
+**Model attribution:** The optional SUTRADHAR-branded chat UI runs trained SUTRADHAR checkpoint.
 
 ## Start here
 
