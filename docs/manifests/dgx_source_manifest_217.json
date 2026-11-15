@@ -1,0 +1,1103 @@
+{
+  "scope": "source-only user review required",
+  "files": [
+    {
+      "path": "scripts/sutradhar_bitnet_model_v2.py",
+      "size_bytes": 3868,
+      "sha256": "d96b757b5f9cbe923db93c75315007fff2c35ffdecd5ec5588099fbf5a8164c1"
+    },
+    {
+      "path": "scripts/sutradhar_labs_pqh_v1.py",
+      "size_bytes": 3281,
+      "sha256": "0fba29212271bf0492d27dc05748905014e30afe693c089b7e4696a26924e1b0"
+    },
+    {
+      "path": "external_sources/150_sutradhar_cpu_thread_sweep_v1.py",
+      "size_bytes": 6655,
+      "sha256": "4a1edff7df36806af101d31e06db3ead83f0d9853c97fb4b2365bb0f4c8a5746"
+    },
+    {
+      "path": "external_sources/151_sutradhar_cached_labs_pqh_cpu_v1.py",
+      "size_bytes": 12350,
+      "sha256": "c4e505d29c4404eafe3556c2fe6b3403f8454ab0b71122ac42ae3a2491002ddd"
+    },
+    {
+      "path": "external_sources/153_sutradhar_cpu_generation_quality_v1.py",
+      "size_bytes": 13421,
+      "sha256": "c91a59f7eac343fa952e422c31009bbd645a2adfbb19d199a14e75cc38f409b0"
+    },
+    {
+      "path": "external_sources/155b_sutradhar_exact_packed_ternary_storage_v1.py",
+      "size_bytes": 13758,
+      "sha256": "3d2925f74b84a4eb0bed708a91225a2086778c13b36e7bb8ded90e5be25d1729"
+    },
+    {
+      "path": "external_sources/157_sutradhar_overnight_packed_loader_longform_v1.py",
+      "size_bytes": 16163,
+      "sha256": "f61131b2902af979a245d638ca60b968b6ac7c40453f7ccca0347acec619a5c6"
+    },
+    {
+      "path": "external_sources/163_sutradhar_packed_cli_memory_probe_v1.py",
+      "size_bytes": 7265,
+      "sha256": "d21fdf1875ac626f9fdf23392c6feb2e58107bdc8384fda948ff310108dff5ee"
+    },
+    {
+      "path": "external_sources/186b_sutradhar_fullmodel_packed_cpu_smoke_v1.py",
+      "size_bytes": 10803,
+      "sha256": "d73d977a959e2e9816b3afdc0befea41e69026b4fb48086831100b37b7562b17"
+    },
+    {
+      "path": "external_sources/187_sutradhar_fullmodel_logits_equivalence_v1.py",
+      "size_bytes": 6998,
+      "sha256": "821c48da68c18a8c8c009df103d45e32cf51e1ad88573f4ba7d88995a56ec93c"
+    },
+    {
+      "path": "external_sources/190_sutradhar_forced_quantized_inputs_v1.py",
+      "size_bytes": 14188,
+      "sha256": "8f2fba5deb2fc22293f05aef166045f1ab8edf5e68262df0cfa5ab17035ea96c"
+    },
+    {
+      "path": "external_sources/194_sutradhar_fp32_accumulation_ablation_v1.py",
+      "size_bytes": 7035,
+      "sha256": "59fe69715ee6f6b1ba9fae11397d0fe3c5704d7fee66e281393c8fe4aef71a52"
+    },
+    {
+      "path": "external_sources/196_sutradhar_first_boundary_precision_v1.py",
+      "size_bytes": 13880,
+      "sha256": "3cb3776b9af674a08b16b1d450027af7265f403d854697199f85badb395ac00c"
+    },
+    {
+      "path": "external_sources/197_sutradhar_mkl_tiled_oracle_v1.py",
+      "size_bytes": 9780,
+      "sha256": "0555e612a7bb08fe6a541765e00a03d68da7515c8b93598db142d4aceacf07dc"
+    },
+    {
+      "path": "external_sources/199_sutradhar_compiled_tiled_mkl_v1.py",
+      "size_bytes": 12958,
+      "sha256": "1604f080dcd4bdb5f98c655afd448751c72f0b5d5d659f5ee6373c02ce6ec6b4"
+    },
+    {
+      "path": "external_sources/201_sutradhar_compiled_mkl_eos_benchmark_v1.py",
+      "size_bytes": 7066,
+      "sha256": "da8342227cda2130b433dfcb65e047f1c52ad73b6f1000f44872c9d37972e167"
+    },
+    {
+      "path": "external_sources/208_export_golden_dgx.py",
+      "size_bytes": 4344,
+      "sha256": "7542cc1d261f9539f0a3faafae9b3eb44fbef1c7c2e15ad84fa5d63a28973638"
+    },
+    {
+      "path": "external_sources/208_package_original_tokenizer.py",
+      "size_bytes": 5653,
+      "sha256": "1964322971762bc209d0c66448fce6bc0daafe9ee74e564738fd1160da7fa127"
+    },
+    {
+      "path": "external_sources/packed_ternary_cpu.cpp",
+      "size_bytes": 1724,
+      "sha256": "e3db3e780467759d95cde90020c1c6a2a331c9c6a815c9dfdb2d49cf100760f3"
+    },
+    {
+      "path": "external_sources/packed_mkl_tiled_cpu.cpp",
+      "size_bytes": 2927,
+      "sha256": "854d6bab03d452ffc03397f91428fa3764f6d7dda2d66e050e762372d5b0168e"
+    }
+  ],
+  "missing_allowlisted_paths": [
+    "external_sources/188_sutradhar_layerwise_trace_v1.py",
+    "external_sources/189_sutradhar_quantization_trace_v1.py"
+  ],
+  "other_source_code_candidates_METADATA_ONLY": [
+    {
+      "path": "external_sources/134_sutradhar_v4_vs_v6_eos_generation_probe.py",
+      "size_bytes": 8641
+    },
+    {
+      "path": "external_sources/136_sutradhar_decoding_ablation.py",
+      "size_bytes": 10164
+    },
+    {
+      "path": "external_sources/137_sutradhar_phase2_stage_candidate.py",
+      "size_bytes": 12332
+    },
+    {
+      "path": "external_sources/138_sutradhar_phase2_review_staging_v2.py",
+      "size_bytes": 12680
+    },
+    {
+      "path": "external_sources/139_sutradhar_phase2_structural_triage_v1.py",
+      "size_bytes": 10277
+    },
+    {
+      "path": "external_sources/140_sutradhar_ingest_completed_reviews.py",
+      "size_bytes": 9203
+    },
+    {
+      "path": "external_sources/140_sutradhar_ingest_completed_reviews_v2.py",
+      "size_bytes": 10288
+    },
+    {
+      "path": "external_sources/141_sutradhar_phase2_screened_review_only_v1.py",
+      "size_bytes": 11655
+    },
+    {
+      "path": "external_sources/142_sutradhar_indiccorp_hindi_provenance_sample_v1.py",
+      "size_bytes": 10179
+    },
+    {
+      "path": "external_sources/143_sutradhar_indiccorp_hindi_source_sample_v2.py",
+      "size_bytes": 12441
+    },
+    {
+      "path": "external_sources/144_sutradhar_indiccorp_hindi_window_sampler_v1.py",
+      "size_bytes": 14009
+    },
+    {
+      "path": "external_sources/145_sutradhar_hindi_qa_provenance_v1.py",
+      "size_bytes": 13032
+    },
+    {
+      "path": "external_sources/146_sutradhar_ingest_hindi_90_completed_review_v1.py",
+      "size_bytes": 13119
+    },
+    {
+      "path": "external_sources/147_sutradhar_deadline_matched_gpu_evaluation_v1.py",
+      "size_bytes": 12422
+    },
+    {
+      "path": "external_sources/148_sutradhar_inference_export_and_deadline_bundle_v1.py",
+      "size_bytes": 8512
+    },
+    {
+      "path": "external_sources/148b_sutradhar_recover_inference_export_v1.py",
+      "size_bytes": 7297
+    },
+    {
+      "path": "external_sources/149_sutradhar_deadline_inference_smoke_v1.py",
+      "size_bytes": 9254
+    },
+    {
+      "path": "external_sources/152_sutradhar_inplace_cache_cpu_generation_v1.py",
+      "size_bytes": 12594
+    },
+    {
+      "path": "external_sources/154_sutradhar_frozen_labs_sensitivity_v1.py",
+      "size_bytes": 9751
+    },
+    {
+      "path": "external_sources/155_sutradhar_packed_ternary_storage_v1.py",
+      "size_bytes": 10702
+    },
+    {
+      "path": "external_sources/156_sutradhar_final_evidence_handoff_v1.py",
+      "size_bytes": 12260
+    },
+    {
+      "path": "external_sources/158_sutradhar_extended_gpu_validation_v1.py",
+      "size_bytes": 8378
+    },
+    {
+      "path": "external_sources/158b_sutradhar_extended_gpu_validation_fixed_v1.py",
+      "size_bytes": 9068
+    },
+    {
+      "path": "external_sources/159_sutradhar_paired_uncertainty_158b_v1.py",
+      "size_bytes": 7269
+    },
+    {
+      "path": "external_sources/160_sutradhar_extended_v4_v6_gpu_comparison_v1.py",
+      "size_bytes": 9834
+    },
+    {
+      "path": "external_sources/161_sutradhar_blind_human_review_pack_v1.py",
+      "size_bytes": 8873
+    },
+    {
+      "path": "external_sources/162_sutradhar_ai_assisted_quality_analysis_v1.py",
+      "size_bytes": 8951
+    },
+    {
+      "path": "external_sources/164_sutradhar_phase2_readonly_privacy_exact_overlap_v1.py",
+      "size_bytes": 15734
+    },
+    {
+      "path": "external_sources/165_sutradhar_train_eval_decontamination_triage_v1.py",
+      "size_bytes": 13682
+    },
+    {
+      "path": "external_sources/166_sutradhar_eval_sample_provenance_and_clean_windows_v1.py",
+      "size_bytes": 13297
+    },
+    {
+      "path": "external_sources/167_sutradhar_clean_exact_matched_gpu_reevaluation_v1.py",
+      "size_bytes": 9339
+    },
+    {
+      "path": "external_sources/168_sutradhar_train_eval_token_passage_audit_v1.py",
+      "size_bytes": 13021
+    },
+    {
+      "path": "external_sources/169_sutradhar_strict_passage_filtered_windows_v1.py",
+      "size_bytes": 10038
+    },
+    {
+      "path": "external_sources/170_sutradhar_strict_passage_matched_gpu_v1.py",
+      "size_bytes": 9310
+    },
+    {
+      "path": "external_sources/171_sutradhar_strict_evidence_snapshot_v1.py",
+      "size_bytes": 12476
+    },
+    {
+      "path": "external_sources/172_sutradhar_scientific_implementation_audit_v1.py",
+      "size_bytes": 9423
+    },
+    {
+      "path": "external_sources/173_sutradhar_governance_review_queues_v1.py",
+      "size_bytes": 8159
+    },
+    {
+      "path": "external_sources/174_sutradhar_private_pii_manual_review_v1.py",
+      "size_bytes": 7256
+    },
+    {
+      "path": "external_sources/175_local_short_context_review.py",
+      "size_bytes": 8761
+    },
+    {
+      "path": "external_sources/177_sutradhar_review_only_neardup_privacy_v1.py",
+      "size_bytes": 10610
+    },
+    {
+      "path": "external_sources/178_sutradhar_merge_177_conservative_exclusions_v1.py",
+      "size_bytes": 6814
+    },
+    {
+      "path": "external_sources/180_sutradhar_direct_packed_cpu_probe_v1.py",
+      "size_bytes": 6691
+    },
+    {
+      "path": "external_sources/181_sutradhar_all64_packed_reference_capture_v1.py",
+      "size_bytes": 6790
+    },
+    {
+      "path": "external_sources/181_sutradhar_pqh_frozen_strict_v1.py",
+      "size_bytes": 10979
+    },
+    {
+      "path": "external_sources/182_sutradhar_packed_numerical_triage_v1.py",
+      "size_bytes": 5911
+    },
+    {
+      "path": "external_sources/182_sutradhar_pqh_paired_analysis_v1.py",
+      "size_bytes": 5641
+    },
+    {
+      "path": "external_sources/184_sutradhar_compiled_packed_cpu_validation_v1.py",
+      "size_bytes": 5053
+    },
+    {
+      "path": "external_sources/184b_sutradhar_compiled_packed_cpu_validation_v1.py",
+      "size_bytes": 5088
+    },
+    {
+      "path": "external_sources/185_sutradhar_all64_fullmatrix_compiled_cpu_v1.py",
+      "size_bytes": 7012
+    },
+    {
+      "path": "external_sources/186_sutradhar_fullmodel_packed_cpu_smoke_v1.py",
+      "size_bytes": 9325
+    },
+    {
+      "path": "external_sources/188_sutradhar_fullmodel_divergence_trace_v1.py",
+      "size_bytes": 9813
+    },
+    {
+      "path": "external_sources/189_sutradhar_quantization_boundary_trace_v1.py",
+      "size_bytes": 12846
+    },
+    {
+      "path": "external_sources/193_sutradhar_eos_aware_packed_cpu_v1.py",
+      "size_bytes": 11300
+    },
+    {
+      "path": "external_sources/198_sutradhar_v6_variable_length_eval_v1.py",
+      "size_bytes": 7640
+    },
+    {
+      "path": "external_sources/200_sutradhar_v6_bf16_matched_eval_v1.py",
+      "size_bytes": 7795
+    },
+    {
+      "path": "external_sources/201_sutradhar_matched_internal_baselines_v1.py",
+      "size_bytes": 7689
+    },
+    {
+      "path": "external_sources/202_sutradhar_qwen_matched_bpb_v1.py",
+      "size_bytes": 9517
+    },
+    {
+      "path": "external_sources/203_sutradhar_paired_bootstrap_v1.py",
+      "size_bytes": 10590
+    },
+    {
+      "path": "external_sources/204_sutradhar_provenance_preflight_v1.py",
+      "size_bytes": 12325
+    },
+    {
+      "path": "external_sources/208_sutradhar_selected_source_overlap_v1.py",
+      "size_bytes": 12934
+    },
+    {
+      "path": "external_sources/209_sutradhar_flagged_passage_sensitivity_v1.py",
+      "size_bytes": 13048
+    },
+    {
+      "path": "external_sources/212_sutradhar_ancestral_cache_token_screen_v1.py",
+      "size_bytes": 16364
+    },
+    {
+      "path": "external_sources/212_sutradhar_ancestral_cache_token_screen_v2.py",
+      "size_bytes": 17962
+    },
+    {
+      "path": "external_sources/215_sutradhar_v2_cache_token_screen_v1.py",
+      "size_bytes": 10821
+    },
+    {
+      "path": "external_sources/217_collect_dgx_sources.py",
+      "size_bytes": 3188
+    },
+    {
+      "path": "external_sources/218_sutradhar_original_1b_cache_token_screen_v1.py",
+      "size_bytes": 13141
+    },
+    {
+      "path": "external_sources/219_sutradhar_ancestral_overlap_union_sensitivity_v1.py",
+      "size_bytes": 17401
+    },
+    {
+      "path": "external_sources/220_sutradhar_original_tokenizer_provenance_preflight_v1.py",
+      "size_bytes": 12968
+    },
+    {
+      "path": "external_sources/221_sutradhar_independent_eval_intake_v1.py",
+      "size_bytes": 15376
+    },
+    {
+      "path": "external_sources/222_sutradhar_pilot_human_intake_helper_v1.py",
+      "size_bytes": 9252
+    },
+    {
+      "path": "external_sources/223_sutradhar_wikimedia_bulk_intake_v1.py",
+      "size_bytes": 18129
+    },
+    {
+      "path": "external_sources/224_sutradhar_discovery_review_pool_v1.py",
+      "size_bytes": 9456
+    },
+    {
+      "path": "external_sources/226_sutradhar_pinned_revision_preview_v1.py",
+      "size_bytes": 14620
+    },
+    {
+      "path": "external_sources/227_sutradhar_private_bulk_human_review_v1.py",
+      "size_bytes": 16108
+    },
+    {
+      "path": "external_sources/232_sutradhar_human_authored_pilot_intake_v1.py",
+      "size_bytes": 15436
+    },
+    {
+      "path": "external_sources/235_sutradhar_public_licensed_bulk_candidates_v1.py",
+      "size_bytes": 23042
+    },
+    {
+      "path": "external_sources/236_sutradhar_public_candidate_integrity_pack_v1.py",
+      "size_bytes": 11736
+    },
+    {
+      "path": "external_sources/237_sutradhar_bounded_gpu_soak_v1.py",
+      "size_bytes": 5972
+    },
+    {
+      "path": "external_sources/241_sutradhar_shortlist_ancestral_cache_screen_v1.py",
+      "size_bytes": 14217
+    },
+    {
+      "path": "external_sources/242_sutradhar_shortlist_raw_source_overlap_v1.py",
+      "size_bytes": 12986
+    },
+    {
+      "path": "external_sources/253_sutradhar_v6_variable_length_bf16_v1.py",
+      "size_bytes": 7704
+    },
+    {
+      "path": "external_sources/SUTRADHAR_Script132_Provisional_Prepare.py",
+      "size_bytes": 10440
+    },
+    {
+      "path": "external_sources/audit_mutant_raw.py",
+      "size_bytes": 4587
+    },
+    {
+      "path": "external_sources/audit_v6_passages.py",
+      "size_bytes": 3005
+    },
+    {
+      "path": "external_sources/build_v6_hindi_mix.py",
+      "size_bytes": 3414
+    },
+    {
+      "path": "external_sources/download_mutant_parquet.py",
+      "size_bytes": 3548
+    },
+    {
+      "path": "external_sources/finalize_v6_passage_screen.py",
+      "size_bytes": 4174
+    },
+    {
+      "path": "external_sources/packed_ternary_cpu_fp32.cpp",
+      "size_bytes": 1694
+    },
+    {
+      "path": "external_sources/prepare_provisional_sutradhar_132.py",
+      "size_bytes": 10440
+    },
+    {
+      "path": "external_sources/prepare_sutradhar_128.py",
+      "size_bytes": 5052
+    },
+    {
+      "path": "external_sources/prepare_sutradhar_130.py",
+      "size_bytes": 6016
+    },
+    {
+      "path": "external_sources/prepare_sutradhar_133_long_run.py",
+      "size_bytes": 16852
+    },
+    {
+      "path": "external_sources/stage_mutant_gov_v6.py",
+      "size_bytes": 3614
+    },
+    {
+      "path": "external_sources/sutradhar_131_audit_and_launch.py",
+      "size_bytes": 14971
+    },
+    {
+      "path": "external_sources/sutradhar_254_context_eval.py",
+      "size_bytes": 7481
+    },
+    {
+      "path": "external_sources/sutradhar_255_gpu_multilingual_generation_v1.py",
+      "size_bytes": 9665
+    },
+    {
+      "path": "external_sources/sutradhar_256_gpu_decoding_intervention_v1.py",
+      "size_bytes": 12148
+    },
+    {
+      "path": "external_sources/sutradhar_258_gpu_qwen_generation_baseline_v1.py",
+      "size_bytes": 7155
+    },
+    {
+      "path": "external_sources/sutradhar_259_gpu_qwen_cached_generation_v1.py",
+      "size_bytes": 7323
+    },
+    {
+      "path": "external_sources/sutradhar_263_multilingual_forced_choice_gpu_v1.py",
+      "size_bytes": 11184
+    },
+    {
+      "path": "external_sources/sutradhar_264_synthetic_matched_train_ablation_v1.py",
+      "size_bytes": 9840
+    },
+    {
+      "path": "external_sources/sutradhar_265_synthetic_teacher_student_distillation_v1.py",
+      "size_bytes": 14692
+    },
+    {
+      "path": "external_sources/sutradhar_266_synthetic_cyclic_precision_gpu_v1.py",
+      "size_bytes": 13027
+    },
+    {
+      "path": "external_sources/sutradhar_267_fullscale_gradient_integration_gpu_v1.py",
+      "size_bytes": 12270
+    },
+    {
+      "path": "external_sources/sutradhar_268_newpassage_matched_bpb_gpu_v1.py",
+      "size_bytes": 20693
+    },
+    {
+      "path": "external_sources/sutradhar_269_blind_multilingual_quality_pack_gpu_v1.py",
+      "size_bytes": 19839
+    },
+    {
+      "path": "external_sources/sutradhar_270_fullscale_multistep_synthetic_ablation_gpu_v1.py",
+      "size_bytes": 13861
+    },
+    {
+      "path": "external_sources/sutradhar_271_v3_v4_v6_checkpoint_selection_gpu_v1.py",
+      "size_bytes": 9800
+    },
+    {
+      "path": "external_sources/sutradhar_272_packed_ternary_exception_impact_gpu_v1.py",
+      "size_bytes": 13223
+    },
+    {
+      "path": "external_sources/v6_privacy_rebuild.py",
+      "size_bytes": 4668
+    },
+    {
+      "path": "scripts/00_verify_a100.py",
+      "size_bytes": 1619
+    },
+    {
+      "path": "scripts/01_verify_inputs.py",
+      "size_bytes": 1433
+    },
+    {
+      "path": "scripts/02_make_clean_eval_split.py",
+      "size_bytes": 2832
+    },
+    {
+      "path": "scripts/03_pack_dataset.py",
+      "size_bytes": 2464
+    },
+    {
+      "path": "scripts/04_build_sutradhar_llama.py",
+      "size_bytes": 4846
+    },
+    {
+      "path": "scripts/04b_build_sutradhar_llama_byteinit.py",
+      "size_bytes": 6520
+    },
+    {
+      "path": "scripts/05_train_1b.py",
+      "size_bytes": 6335
+    },
+    {
+      "path": "scripts/05_train_1b_h100_full_v1.py",
+      "size_bytes": 6458
+    },
+    {
+      "path": "scripts/06_generate_probe.py",
+      "size_bytes": 1368
+    },
+    {
+      "path": "scripts/07_lexical_align.py",
+      "size_bytes": 12247
+    },
+    {
+      "path": "scripts/08_phase1b_staged_unfreeze.py",
+      "size_bytes": 15788
+    },
+    {
+      "path": "scripts/09_build_phase1c_cache.py",
+      "size_bytes": 2631
+    },
+    {
+      "path": "scripts/100_finalize_hinglish_v3_candidate.py",
+      "size_bytes": 6515
+    },
+    {
+      "path": "scripts/101_stage_punjabi_v3.py",
+      "size_bytes": 7954
+    },
+    {
+      "path": "scripts/102_clean_punjabi_v3_conservative.py",
+      "size_bytes": 9148
+    },
+    {
+      "path": "scripts/103_build_english_v3.py",
+      "size_bytes": 3081
+    },
+    {
+      "path": "scripts/104_stage_hindi_v3.py",
+      "size_bytes": 6081
+    },
+    {
+      "path": "scripts/105_build_corpus_v3_pilot.py",
+      "size_bytes": 9900
+    },
+    {
+      "path": "scripts/106_resume_sutradhar_v3_20step.py",
+      "size_bytes": 12959
+    },
+    {
+      "path": "scripts/107_continue_sutradhar_v3_100step.py",
+      "size_bytes": 13636
+    },
+    {
+      "path": "scripts/108_compare_sutradhar_v3_generations.py",
+      "size_bytes": 7229
+    },
+    {
+      "path": "scripts/109_diagnose_sutradhar_eos.py",
+      "size_bytes": 5574
+    },
+    {
+      "path": "scripts/10_phase1c_teacher_distill.py",
+      "size_bytes": 24306
+    },
+    {
+      "path": "scripts/110_continue_sutradhar_v3_500step.py",
+      "size_bytes": 13719
+    },
+    {
+      "path": "scripts/111_continue_sutradhar_v3_long_5000step.py",
+      "size_bytes": 17090
+    },
+    {
+      "path": "scripts/112_sutradhar_matched_forward_diagnostic.py",
+      "size_bytes": 10305
+    },
+    {
+      "path": "scripts/113_sutradhar_document_sampler_preflight.py",
+      "size_bytes": 7065
+    },
+    {
+      "path": "scripts/114_stage_sutradhar_corpus_v4_review.py",
+      "size_bytes": 8044
+    },
+    {
+      "path": "scripts/115_sutradhar_v4_unicode_policy_review.py",
+      "size_bytes": 8697
+    },
+    {
+      "path": "scripts/117_prepare_sutradhar_v4_experimental.py",
+      "size_bytes": 14612
+    },
+    {
+      "path": "scripts/118_pack_sutradhar_v4_matched_pilots.py",
+      "size_bytes": 5099
+    },
+    {
+      "path": "scripts/119_train_sutradhar_v3_v4_matched_100step.py",
+      "size_bytes": 18100
+    },
+    {
+      "path": "scripts/11_compare_teachers.py",
+      "size_bytes": 4394
+    },
+    {
+      "path": "scripts/120_compare_sutradhar_v3_v4_100step.py",
+      "size_bytes": 3407
+    },
+    {
+      "path": "scripts/121_patch_sutradhar_117_hinglish.py",
+      "size_bytes": 3383
+    },
+    {
+      "path": "scripts/122_sutradhar_paired_eos_probe.py",
+      "size_bytes": 8628
+    },
+    {
+      "path": "scripts/123_continue_sutradhar_v3_control_200step.py",
+      "size_bytes": 17826
+    },
+    {
+      "path": "scripts/124_prepare_sutradhar_v5_length_ablation.py",
+      "size_bytes": 9222
+    },
+    {
+      "path": "scripts/125_pack_sutradhar_v5_length_matched.py",
+      "size_bytes": 10404
+    },
+    {
+      "path": "scripts/126_train_sutradhar_v5_length_100step.py",
+      "size_bytes": 20102
+    },
+    {
+      "path": "scripts/127_pack_sutradhar_v6_gov_matched.py",
+      "size_bytes": 5825
+    },
+    {
+      "path": "scripts/128_train_sutradhar_v6_gov_mix_100step.py",
+      "size_bytes": 21323
+    },
+    {
+      "path": "scripts/129_pack_sutradhar_v6_privacy_filtered.py",
+      "size_bytes": 5881
+    },
+    {
+      "path": "scripts/12_phase1d_qwen_distill.py",
+      "size_bytes": 20885
+    },
+    {
+      "path": "scripts/130_train_sutradhar_v6_privacy_filtered_100step_v2.py",
+      "size_bytes": 21454
+    },
+    {
+      "path": "scripts/132_train_sutradhar_v6_provisional_noncommercial_100step_v1.py",
+      "size_bytes": 21458
+    },
+    {
+      "path": "scripts/133_continue_sutradhar_v6_provisional_5000step_v1.py",
+      "size_bytes": 21682
+    },
+    {
+      "path": "scripts/13_benchmark_sarvam.py",
+      "size_bytes": 4919
+    },
+    {
+      "path": "scripts/14_benchmark_gemma.py",
+      "size_bytes": 7366
+    },
+    {
+      "path": "scripts/15_build_sarvam_sequence_distill.py",
+      "size_bytes": 13292
+    },
+    {
+      "path": "scripts/16_build_clean_hinglish_pool.py",
+      "size_bytes": 3170
+    },
+    {
+      "path": "scripts/16b_refine_hinglish_pool.py",
+      "size_bytes": 2425
+    },
+    {
+      "path": "scripts/17_audit_hinglish_sutradhar_tokenizer.py",
+      "size_bytes": 5988
+    },
+    {
+      "path": "scripts/18_build_phase1e_balanced.py",
+      "size_bytes": 3676
+    },
+    {
+      "path": "scripts/19_finalize_phase1e_distill_dataset.py",
+      "size_bytes": 8859
+    },
+    {
+      "path": "scripts/20_phase1e_sarvam_sequence_train.py",
+      "size_bytes": 28425
+    },
+    {
+      "path": "scripts/21_build_native_smoke_cache.py",
+      "size_bytes": 15116
+    },
+    {
+      "path": "scripts/22_train_native_100m_smoke.py",
+      "size_bytes": 18999
+    },
+    {
+      "path": "scripts/23_build_large_hinglish_pool.py",
+      "size_bytes": 3236
+    },
+    {
+      "path": "scripts/23b_refine_large_hinglish_pool.py",
+      "size_bytes": 2490
+    },
+    {
+      "path": "scripts/24_build_native_stage1_cache.py",
+      "size_bytes": 18568
+    },
+    {
+      "path": "scripts/25_train_native_100m_50m.py",
+      "size_bytes": 19120
+    },
+    {
+      "path": "scripts/26_build_sutradhar_1b_cache.py",
+      "size_bytes": 24314
+    },
+    {
+      "path": "scripts/27_train_sutradhar_1b.py",
+      "size_bytes": 34182
+    },
+    {
+      "path": "scripts/28_build_sutradhar_1b_cache_h100.py",
+      "size_bytes": 24334
+    },
+    {
+      "path": "scripts/29_phase1e_sarvam_continue_h100.py",
+      "size_bytes": 28418
+    },
+    {
+      "path": "scripts/30_phase1e_sarvam_tokennorm_h100.py",
+      "size_bytes": 29908
+    },
+    {
+      "path": "scripts/31_sutradhar_phase1b_long_h100.py",
+      "size_bytes": 16494
+    },
+    {
+      "path": "scripts/32_bitnet_lm_smoke.py",
+      "size_bytes": 3866
+    },
+    {
+      "path": "scripts/33_sutradhar_bitnet_arch.py",
+      "size_bytes": 5186
+    },
+    {
+      "path": "scripts/34_sutradhar_bitnet_arch_v2.py",
+      "size_bytes": 5313
+    },
+    {
+      "path": "scripts/35_teacher_eos_probe.py",
+      "size_bytes": 2923
+    },
+    {
+      "path": "scripts/36_train_sutradhar_bitnet_1b.py",
+      "size_bytes": 6682
+    },
+    {
+      "path": "scripts/37_export_bitnet_1b.py",
+      "size_bytes": 2504
+    },
+    {
+      "path": "scripts/38_evaluate_bitnet_generation.py",
+      "size_bytes": 3503
+    },
+    {
+      "path": "scripts/39_diagnose_bitnet_eos.py",
+      "size_bytes": 3637
+    },
+    {
+      "path": "scripts/40_export_bitnet_20k.py",
+      "size_bytes": 2501
+    },
+    {
+      "path": "scripts/41_evaluate_bitnet_20k.py",
+      "size_bytes": 3494
+    },
+    {
+      "path": "scripts/42_teacher_student_ce.py",
+      "size_bytes": 3017
+    },
+    {
+      "path": "scripts/43_bitnet_kd_pilot.py",
+      "size_bytes": 7416
+    },
+    {
+      "path": "scripts/44_bitnet_ce_control.py",
+      "size_bytes": 7417
+    },
+    {
+      "path": "scripts/45_ce_low_lr.py",
+      "size_bytes": 7547
+    },
+    {
+      "path": "scripts/46_kd_low_lr.py",
+      "size_bytes": 7547
+    },
+    {
+      "path": "scripts/47_train_bitnet_native_low_lr.py",
+      "size_bytes": 6974
+    },
+    {
+      "path": "scripts/48_export_bitnet_26k.py",
+      "size_bytes": 2512
+    },
+    {
+      "path": "scripts/49_evaluate_bitnet_26k.py",
+      "size_bytes": 3494
+    },
+    {
+      "path": "scripts/50_prepare_hingcorpus_pilot.py",
+      "size_bytes": 3765
+    },
+    {
+      "path": "scripts/51_audit_hingcorpus_pilot.py",
+      "size_bytes": 3071
+    },
+    {
+      "path": "scripts/52_prepare_english_pilot.py",
+      "size_bytes": 4961
+    },
+    {
+      "path": "scripts/53_audit_english_pilot.py",
+      "size_bytes": 3464
+    },
+    {
+      "path": "scripts/54_build_multilingual_cache.py",
+      "size_bytes": 6352
+    },
+    {
+      "path": "scripts/55_multilingual_bitnet_pilot.py",
+      "size_bytes": 8363
+    },
+    {
+      "path": "scripts/56_evaluate_multilingual_pilot.py",
+      "size_bytes": 3520
+    },
+    {
+      "path": "scripts/57_multilingual_extension.py",
+      "size_bytes": 9408
+    },
+    {
+      "path": "scripts/58_evaluate_multilingual_27500.py",
+      "size_bytes": 3528
+    },
+    {
+      "path": "scripts/59_export_bitnet_27500.py",
+      "size_bytes": 2523
+    },
+    {
+      "path": "scripts/60_multilingual_training_v2.py",
+      "size_bytes": 9411
+    },
+    {
+      "path": "scripts/61_evaluate_multilingual_32500.py",
+      "size_bytes": 3526
+    },
+    {
+      "path": "scripts/62_review_phinglish_source.py",
+      "size_bytes": 4264
+    },
+    {
+      "path": "scripts/63_multilingual_training_v3.py",
+      "size_bytes": 9410
+    },
+    {
+      "path": "scripts/64_train_sutradhar_to_50k.py",
+      "size_bytes": 9397
+    },
+    {
+      "path": "scripts/65_evaluate_bitnet_50k.py",
+      "size_bytes": 3496
+    },
+    {
+      "path": "scripts/66_probe_labs_pqh.py",
+      "size_bytes": 3711
+    },
+    {
+      "path": "scripts/67_validate_labs_50k.py",
+      "size_bytes": 5512
+    },
+    {
+      "path": "scripts/68_validate_labs_bridge_50k.py",
+      "size_bytes": 5783
+    },
+    {
+      "path": "scripts/69_diagnose_labs_components.py",
+      "size_bytes": 6161
+    },
+    {
+      "path": "scripts/70_validate_anchored_labs.py",
+      "size_bytes": 6471
+    },
+    {
+      "path": "scripts/71_test_labs_pqh_module.py",
+      "size_bytes": 1683
+    },
+    {
+      "path": "scripts/72_train_labs_pqh_100step.py",
+      "size_bytes": 8512
+    },
+    {
+      "path": "scripts/73_verify_labs_50100.py",
+      "size_bytes": 5174
+    },
+    {
+      "path": "scripts/74_train_labs_pqh_overnight.py",
+      "size_bytes": 9783
+    },
+    {
+      "path": "scripts/75_train_labs_pqh_until_10am.py",
+      "size_bytes": 10435
+    },
+    {
+      "path": "scripts/76_evaluate_labs_pqh_69600.py",
+      "size_bytes": 4092
+    },
+    {
+      "path": "scripts/77_diagnose_generation_eos.py",
+      "size_bytes": 5352
+    },
+    {
+      "path": "scripts/78_audit_training_cache.py",
+      "size_bytes": 3593
+    },
+    {
+      "path": "scripts/79_audit_raw_corpus_lengths.py",
+      "size_bytes": 3862
+    },
+    {
+      "path": "scripts/80_extract_english_longform_v2.py",
+      "size_bytes": 7600
+    },
+    {
+      "path": "scripts/81_audit_available_multilingual_sources.py",
+      "size_bytes": 5094
+    },
+    {
+      "path": "scripts/82_audit_indic_longform.py",
+      "size_bytes": 5695
+    },
+    {
+      "path": "scripts/83_build_punjabi_longform_v2.py",
+      "size_bytes": 7393
+    },
+    {
+      "path": "scripts/85_tokenize_all_sutradhar.py",
+      "size_bytes": 13398
+    },
+    {
+      "path": "scripts/86_build_sutradhar_v2_pilot_cache.py",
+      "size_bytes": 7513
+    },
+    {
+      "path": "scripts/86b_build_sutradhar_v2_pilot_cache.py",
+      "size_bytes": 7518
+    },
+    {
+      "path": "scripts/87_train_balanced_tokenizer_candidate.py",
+      "size_bytes": 7311
+    },
+    {
+      "path": "scripts/88_train_hindi_recovery_tokenizer.py",
+      "size_bytes": 7323
+    },
+    {
+      "path": "scripts/89_train_multilingual_tokenizer_v3.py",
+      "size_bytes": 7335
+    },
+    {
+      "path": "scripts/91_build_candidate_v2_cache.py",
+      "size_bytes": 7425
+    },
+    {
+      "path": "scripts/92_migrate_train_candidate_v2_smoke.py",
+      "size_bytes": 18918
+    },
+    {
+      "path": "scripts/93_evaluate_candidate_v2_69700.py",
+      "size_bytes": 4141
+    },
+    {
+      "path": "scripts/94_test_normcapped_migration.py",
+      "size_bytes": 19285
+    },
+    {
+      "path": "scripts/95_original_tokenizer_v2_100step.py",
+      "size_bytes": 10448
+    },
+    {
+      "path": "scripts/96_evaluate_original_tokenizer_69700.py",
+      "size_bytes": 4109
+    },
+    {
+      "path": "scripts/97_greedy_diagnostic_69600.py",
+      "size_bytes": 4317
+    },
+    {
+      "path": "scripts/98_greedy_diagnostic_69700.py",
+      "size_bytes": 4319
+    },
+    {
+      "path": "scripts/99_stage_hinglish_v3.py",
+      "size_bytes": 3199
+    },
+    {
+      "path": "scripts/SUTRADHAR_114_corpus_v4_review_retry.py",
+      "size_bytes": 8044
+    },
+    {
+      "path": "scripts/prepare_sutradhar_128.py",
+      "size_bytes": 5052
+    },
+    {
+      "path": "scripts/sutradhar_bitlinear_b158.py",
+      "size_bytes": 2410
+    }
+  ]
+}
