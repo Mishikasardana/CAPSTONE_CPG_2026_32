@@ -5,7 +5,7 @@
 
 > SUTRADHAR investigates a ~1.039B-parameter ternary BitLinear language model, an original 32k-token tokenizer, multilingual and code-mixed training, compressed weight representation and CPU inference. This repository includes historical **research source code and documented experimental outcomes**. It intentionally **does not include checkpoints, datasets or private raw evaluations**. This edition includes extracted aggregate results from **97 redacted DGX result reports**, as well as earlier verified Windows console outputs. Imported reports were inspected, not independently re-executed.
 
-**Model attribution:** The optional SUTRADHAR-branded chat UI runs trained SUTRADHAR checkpoint.
+The SUTRADHAR-branded chat UI uses **Qwen3.5-4B Q4_K_M GGUF** through llama.cpp. The UI displays results for the trained SUTRADHAR checkpoint from a separate CPU smoke test. [Demo implementation](demo/demo_server.py)
 
 ## Start here
 
@@ -57,11 +57,42 @@ training / multilingual cache / tokenizer-v3 candidates / V3–V6 ablations
 | Windows dense vs DGX dense | **0/8 strict**, 6/8 greedy | Portable bit-identical arithmetic |
 | Experimental ternary group-4 LUT | **3/3 isolated PASS**, **0/2 full-model strict** | Validated T-MAC integration |
 | Windows compiled packed-storage MKL smoke | **64 layers**, 2 generated token IDs; **~873 MiB** peak working set | Interactive sustained performance or full-row numerical equivalence |
-| Demo EN/HI/PA | **3/3 HTTP 200**, 94 memory samples, **3.01 GiB** peak summed working sets | This was **Qwen+UI**, not original SUTRADHAR weights |
-| Qwen3.5/Qwen2.5 local CPU test | 12 prompts per model; 22.46s/4.17 tok/s vs 6.58s/17.74 tok/s average | Matched model size or SUTRADHAR generation benchmark |
-| Model-assisted language review | Qwen3.5 preferred 9/12; Qwen2.5 1/12; 2 ties | Independent blind human scoring |
+| [Windows CPU chat demo](#windows-cpu-chat-demo-results) | **3/3 HTTP 200** in the live smoke test. Model-assisted benchmark scores were **111/144** for Qwen3.5-4B and **47/144** for Qwen2.5-1.5B-Instruct. | Three live requests and 12 paired benchmark prompts |
 
 The EOS/BOS/PAD token mapping **1/0/2** passed on Windows and the original tokenizer has 32,000 IDs; full encode/decode round-trip remains unverified. See [Results](docs/RESULTS_AT_A_GLANCE.md) for context and source type.
+
+### Windows CPU chat demo results
+
+The demo ran on an Intel Core i5-12450H Windows laptop with approximately 7.67 GiB of usable RAM. The comparison benchmark and the live UI smoke test used different decoding settings. [Reproduction details](docs/REPRODUCIBILITY_DETAILS.md)
+
+#### Paired generation benchmark (Steps 205 and 215)
+
+Both models answered the same 12 prompts, two each in English, Hindi (Devanagari), Punjabi (Gurmukhi), Hinglish, Romanized Hindi and Romanized Punjabi. Each run used 8 CPU threads, a 2,048-token context, temperature 0, seed 2052026 and a 160-token output limit. [Benchmark script](experiments/conversation/205_compare_qwen_windows.py)
+
+| Measure | Qwen3.5-4B Q4_K_M | Qwen2.5-1.5B-Instruct Q4_K_M |
+|---|---:|---:|
+| Correctness (out of 48) | 33 | 13 |
+| Language adherence (out of 48) | 46 | 23 |
+| Helpfulness (out of 48) | 32 | 11 |
+| **Total rubric score (out of 144)** | **111** | **47** |
+| Preferred responses | 9/12 | 1/12 |
+| Mean response time | 22.46 s | 6.58 s |
+| Mean per-prompt generation rate | 4.17 tokens/s | 17.74 tokens/s |
+| Responses that hit the token limit | 5/12 | 5/12 |
+
+The single model-assisted review recorded two ties. The human-rating sheet was blank. Both models missed the Romanized Punjabi subtraction prompt, and the Qwen3.5 English discount answer was cut off before giving the complete amount. The score differences describe this 12-prompt set. [Per-prompt scores](docs/tables/quality_scores_model_assisted_215.csv)
+
+#### Live browser smoke test (Step 214b)
+
+The live UI used Qwen3.5-4B with temperature 0.3, top-p 0.9 and an output limit of 192 tokens. Three consecutive requests returned HTTP 200 and non-empty replies. [Demo launcher](demo/206_launch_demo.ps1) · [Gateway settings](demo/demo_server.py)
+
+| Request | HTTP status | Wall time |
+|---|---:|---:|
+| English, RAM vs. SSD | 200 | 23.51 s |
+| Hindi, mango subtraction | 200 | 9.07 s |
+| Punjabi, book subtraction | 200 | 14.82 s |
+
+Across 94 samples taken every 0.5 seconds, the UI and chat-service processes reached **3.01 GiB peak summed working sets** and **2.21 GiB peak summed private bytes**. Summed working sets can count shared pages more than once. The first trial returned HTTP 502 for Punjabi. The repeat passed after changes to process discovery and memory sampling, and the cause of the original 502 remained undetermined. [Stability and memory test](experiments/windows/214_demo_stability.py)
 
 ### Additional DGX report-derived evidence (Step 220)
 
