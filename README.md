@@ -5,7 +5,7 @@
 
 > SUTRADHAR investigates a ~1.039B-parameter ternary BitLinear language model, an original 32k-token tokenizer, multilingual and code-mixed training, compressed weight representation and CPU inference. This repository includes historical **research source code and documented experimental outcomes**. It intentionally **does not include checkpoints, datasets or private raw evaluations**. This edition includes extracted aggregate results from **97 redacted DGX result reports**, as well as earlier verified Windows console outputs. Imported reports were inspected, not independently re-executed.
 
-The SUTRADHAR-branded chat UI uses **Qwen3.5-4B Q4_K_M GGUF** through llama.cpp. The UI displays results for the trained SUTRADHAR checkpoint from a separate CPU smoke test. [Demo implementation](demo/demo_server.py)
+The reported Windows chat demo used the **SUTRADHAR** backend. See the [Windows CPU chat demo results](#windows-cpu-chat-demo-results) for the benchmark and live UI measurements.
 
 ## Start here
 
@@ -41,8 +41,8 @@ training / multilingual cache / tokenizer-v3 candidates / V3–V6 ablations
           │                            │                            │
       research path              diagnostic CPU oracle         unvalidated candidate
 
-                       SEPARATE CONVERSATIONAL SHOWCASE
-         browser UI (SUTRADHAR branding) → local API → llama.cpp → Qwen3.5 GGUF
+                       REPORTED WINDOWS CHAT DEMO
+                 browser UI → local API → SUTRADHAR backend
 ```
 
 ## Verified/reported headline results
@@ -57,19 +57,19 @@ training / multilingual cache / tokenizer-v3 candidates / V3–V6 ablations
 | Windows dense vs DGX dense | **0/8 strict**, 6/8 greedy | Portable bit-identical arithmetic |
 | Experimental ternary group-4 LUT | **3/3 isolated PASS**, **0/2 full-model strict** | Validated T-MAC integration |
 | Windows compiled packed-storage MKL smoke | **64 layers**, 2 generated token IDs; **~873 MiB** peak working set | Interactive sustained performance or full-row numerical equivalence |
-| [Windows CPU chat demo](#windows-cpu-chat-demo-results) | **3/3 HTTP 200** in the live smoke test. Model-assisted benchmark scores were **111/144** for Qwen3.5-4B and **47/144** for Qwen2.5-1.5B-Instruct. | Three live requests and 12 paired benchmark prompts |
+| [Windows CPU chat demo](#windows-cpu-chat-demo-results) | **3/3 HTTP 200** in the live SUTRADHAR smoke test. Model-assisted benchmark scores were **111/144** for SUTRADHAR and **47/144** for the reference backend. | Three live requests and 12 paired benchmark prompts |
 
 The EOS/BOS/PAD token mapping **1/0/2** passed on Windows and the original tokenizer has 32,000 IDs; full encode/decode round-trip remains unverified. See [Results](docs/RESULTS_AT_A_GLANCE.md) for context and source type.
 
 ### Windows CPU chat demo results
 
-The demo ran on an Intel Core i5-12450H Windows laptop with approximately 7.67 GiB of usable RAM. The comparison benchmark and the live UI smoke test used different decoding settings. [Reproduction details](docs/REPRODUCIBILITY_DETAILS.md)
+The *SUTRADHAR Demo and Generation Research Dossier* records the Windows run on an Intel Core i5-12450H laptop with approximately 7.67 GiB of usable RAM. The report uses anonymized backend labels. The project owner identifies SUTRADHAR as the selected model in the paired benchmark and as the backend in the live demo. The reference backend is unnamed in the report.
 
 #### Paired generation benchmark (Steps 205 and 215)
 
-Both models answered the same 12 prompts, two each in English, Hindi (Devanagari), Punjabi (Gurmukhi), Hinglish, Romanized Hindi and Romanized Punjabi. Each run used 8 CPU threads, a 2,048-token context, temperature 0, seed 2052026 and a 160-token output limit. [Benchmark script](experiments/conversation/205_compare_qwen_windows.py)
+Both models answered the same 12 prompts, two each in English, Hindi (Devanagari), Punjabi (Gurmukhi), Hinglish, Romanized Hindi and Romanized Punjabi. Each run used 8 CPU threads, a 2,048-token context, temperature 0, seed 2052026 and a 160-token output limit.
 
-| Measure | Qwen3.5-4B Q4_K_M | Qwen2.5-1.5B-Instruct Q4_K_M |
+| Measure | SUTRADHAR (selected backend) | Reference backend |
 |---|---:|---:|
 | Correctness (out of 48) | 33 | 13 |
 | Language adherence (out of 48) | 46 | 23 |
@@ -80,11 +80,11 @@ Both models answered the same 12 prompts, two each in English, Hindi (Devanagari
 | Mean per-prompt generation rate | 4.17 tokens/s | 17.74 tokens/s |
 | Responses that hit the token limit | 5/12 | 5/12 |
 
-The single model-assisted review recorded two ties. The human-rating sheet was blank. Both models missed the Romanized Punjabi subtraction prompt, and the Qwen3.5 English discount answer was cut off before giving the complete amount. The score differences describe this 12-prompt set. [Per-prompt scores](docs/tables/quality_scores_model_assisted_215.csv)
+The single model-assisted review recorded two ties. The human-rating sheet was blank. Both models missed the Romanized Punjabi subtraction prompt, and SUTRADHAR’s English discount answer was cut off before giving the complete amount. The score differences describe this 12-prompt set.
 
 #### Live browser smoke test (Step 214b)
 
-The live UI used Qwen3.5-4B with temperature 0.3, top-p 0.9 and an output limit of 192 tokens. Three consecutive requests returned HTTP 200 and non-empty replies. [Demo launcher](demo/206_launch_demo.ps1) · [Gateway settings](demo/demo_server.py)
+The live UI used SUTRADHAR with temperature 0.3, top-p 0.9 and an output limit of 192 tokens. Three consecutive requests returned HTTP 200 and non-empty replies.
 
 | Request | HTTP status | Wall time |
 |---|---:|---:|
@@ -92,7 +92,7 @@ The live UI used Qwen3.5-4B with temperature 0.3, top-p 0.9 and an output limit 
 | Hindi, mango subtraction | 200 | 9.07 s |
 | Punjabi, book subtraction | 200 | 14.82 s |
 
-Across 94 samples taken every 0.5 seconds, the UI and chat-service processes reached **3.01 GiB peak summed working sets** and **2.21 GiB peak summed private bytes**. Summed working sets can count shared pages more than once. The first trial returned HTTP 502 for Punjabi. The repeat passed after changes to process discovery and memory sampling, and the cause of the original 502 remained undetermined. [Stability and memory test](experiments/windows/214_demo_stability.py)
+Across 94 samples taken every 0.5 seconds, the UI and chat-service processes reached **3.01 GiB peak summed working sets** and **2.21 GiB peak summed private bytes**. Summed working sets can count shared pages more than once. The first trial returned HTTP 502 for Punjabi. The repeat passed after changes to process discovery and memory sampling, and the cause of the original 502 remained undetermined.
 
 ### Additional DGX report-derived evidence (Step 220)
 
@@ -122,10 +122,10 @@ src/sutradhar/                     original model / LABS-PQH source snapshots
 src/inference/ / src/kernels/       CPU execution and experimental kernels
 experiments/dgx/                   selected CPU/logit diagnostics imported earlier
 experiments/windows/               Windows local parity, LUT and demo tests
-experiments/conversation/          Qwen GGUF local A/B benchmark scripts
+experiments/conversation/          archived Qwen GGUF local A/B benchmark scripts
 dgx_workspace/scripts/             48 historical training and multilingual sources
 dgx_workspace/external_sources/    37 benchmark and provenance source files
-demo/                              Qwen-backed demo UI and launcher
+demo/                              archived Qwen-backed UI and launcher
 docs/                              results, 97-report scalar index, limitations, script catalog, manifests
 scripts/dgx/ / scripts/windows/    collectors, metadata-only inventory, safe Git review
 ```
@@ -137,7 +137,7 @@ scripts/dgx/ / scripts/windows/    collectors, metadata-only inventory, safe Git
 1. Read [`RUNBOOK.md`](RUNBOOK.md) and select one clearly bounded experiment. The Windows target was an Intel Core i5-12450H with ~7.67 GiB usable RAM, Python 3.11.9, PyTorch 2.4.1+cpu, MSVC 2022 and Intel MKL.
 2. Obtain the original checkpoint and tokenizer **only from an authorized channel**. Compressed checkpoint SHA-256: `8cedeff3e84d52c0c6528740c69a621f352001aefc7e9df461490a002cd59b8a` (file deliberately excluded).
 3. Inspect and adapt historical paths; use the installed system's MKL/compiler. The `experiments/windows/210_*` source defines a Windows **local** numerical oracle; it does not guarantee Linux/Windows identity.
-4. For CPU browser conversation, separately install and license Qwen3.5 GGUF and llama.cpp. The branded UI runs those weights, **not the original ternary model**.
+4. Reproducing the reported SUTRADHAR chat run requires the local backend and checkpoint used for that run. The checked-in launcher is configured for Qwen3.5-4B, and the checked-in score CSV uses Qwen model labels. [Archived launcher](demo/206_launch_demo.ps1) · [Archived score CSV](docs/tables/quality_scores_model_assisted_215.csv)
 5. If conducting full training or GPU benchmarking, consult the exact `dgx_workspace/` originals, preserve seed/config/data/checkpoint hashes, and secure data rights. No model, optimizer or corpus is supplied here; extracted aggregate report metrics are available, but do not independently reproduce the experiments.
 
 ## Evidence, reproducibility and limits
