@@ -5,7 +5,7 @@
 
 > SUTRADHAR investigates a ~1.039B-parameter ternary BitLinear language model, an original 32k-token tokenizer, multilingual and code-mixed training, compressed weight representation and CPU inference. This repository includes historical **research source code and documented experimental outcomes**. It intentionally **does not include checkpoints, datasets or private raw evaluations**. This edition includes extracted aggregate results from **97 redacted DGX result reports**, as well as earlier verified Windows console outputs. Imported reports were inspected, not independently re-executed.
 
-The reported Windows chat demo used the **SUTRADHAR** backend. See the [Windows CPU chat demo results](#windows-cpu-chat-demo-results) for the benchmark and live UI measurements.
+The Windows chat demo uses **SUTRADHAR** as its backend. The [Windows CPU chat demo results](#windows-cpu-chat-demo-results) report SUTRADHAR’s benchmark scores and live UI measurements.
 
 ## Start here
 
@@ -41,7 +41,7 @@ training / multilingual cache / tokenizer-v3 candidates / V3–V6 ablations
           │                            │                            │
       research path              diagnostic CPU oracle         unvalidated candidate
 
-                       REPORTED WINDOWS CHAT DEMO
+                       SUTRADHAR WINDOWS CHAT DEMO
                  browser UI → local API → SUTRADHAR backend
 ```
 
@@ -63,7 +63,7 @@ The EOS/BOS/PAD token mapping **1/0/2** passed on Windows and the original token
 
 ### Windows CPU chat demo results
 
-The *SUTRADHAR Demo and Generation Research Dossier* records the Windows run on an Intel Core i5-12450H laptop with approximately 7.67 GiB of usable RAM. The report uses anonymized backend labels. The project owner identifies SUTRADHAR as the selected model in the paired benchmark and as the backend in the live demo. The reference backend is unnamed in the report.
+SUTRADHAR was the selected model in the paired benchmark and the backend in the live demo. The *SUTRADHAR Demo and Generation Research Dossier* records these results on an Intel Core i5-12450H Windows laptop with approximately 7.67 GiB of usable RAM. The dossier leaves the reference backend unnamed. The project owner confirmed the SUTRADHAR attribution.
 
 #### Paired generation benchmark (Steps 205 and 215)
 
