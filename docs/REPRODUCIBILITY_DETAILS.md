@@ -15,13 +15,13 @@
 - Cross-OS comparison: Windows dense vs DGX dense failed all eight strict tests; two case-level argmax mismatches; do not call cross-platform exact reproducibility established.
 - Experimental group-4 ternary LUT: three isolated arithmetic tests passed with errors around `3e-8` to `5e-7`, but full-model windows-local logits failed both tested cases (maximum abs errors approximately 0.1467 and 0.1897). An isolated algebra test does not confer end-to-end model equivalence.
 
-## Conversational demo (a distinct model)
+## SUTRADHAR and Qwen2.5 generation comparison
 
-- Uses llama.cpp and **Qwen3.5-4B Q4_K_M** (not SUTRADHAR trained weights). Qwen2.5-1.5B-Instruct Q4_K_M was the comparator.
-- Existing matched prompt benchmark: 12 prompts, 2 per language/style group (English, Hindi, Punjabi, Hinglish, Roman Hindi, Roman Punjabi); temperature 0, seed 2052026, context 2048, maximum generation 160 tokens, 8 threads. Source: uploaded `raw_results.json` and `experiments/conversation/205_compare_qwen_windows.py`.
-- Twelve responses per model yielded measured averages of 22.46 s / 4.17 generated tokens per second for Qwen3.5 versus 6.58 s / 17.74 tokens per second for Qwen2.5 in the historical matched run. Quality scoring was model-assisted, not human blinded. Several completions hit the token limit.
-- Stability: 3/3 (EN, HI, PA) HTTP 200 after fixing the port-detection script; measured 94 samples at 0.5 s, 3,232,878,592 bytes peak *sum* working sets for Qwen + UI. This is not physical system RSS or a simultaneous SUTRADHAR+Qwen claim.
+- The supplied report identifies **SUTRADHAR GGUF Q4_K_M as the CPU-only llama.cpp backend** and **Qwen2.5-1.5B-Instruct Q4_K_M as the comparator**. It uses 12 prompts, two per language/script group (English, Hindi, Punjabi, Hinglish, Roman Hindi, Roman Punjabi), temperature 0, seed 2052026, context 2048, maximum generation 160 tokens, and 8 threads.
+- Reported mean response latency and per-prompt throughput are 22.46 s / 4.17 tokens per second for SUTRADHAR and 6.58 s / 17.74 tokens per second for Qwen2.5. Quality scoring was model-assisted, not human-blinded. Five completions per model hit the token limit.
+- The supplied report and `docs/tables/quality_scores_model_assisted_215.csv` are the attribution sources for this comparison. The archived `experiments/conversation/205_compare_qwen_windows.py` has legacy model defaults and does not reproduce these reported scores; raw generations and the matching run manifest are not included here.
+- Stability: 3/3 (EN, HI, PA) HTTP 200; 94 memory samples at 0.5 s, 3,232,878,592 bytes peak *summed* working sets for the SUTRADHAR + UI process group. This is not physical system RSS or isolated model memory.
 
 ## What is supplied
 
-Source code and narrative evidence, **not a fully turnkey replicated benchmark**. Historical numbered scripts have absolute experiment-path assumptions, dependencies that are not fully pinned, and missing model/data assets. Compile/run only after adapting and verifying the original environment. Do not silently replace original evaluation models with the conversational demo's Qwen engine.
+Source code and narrative evidence, **not a fully turnkey replicated benchmark**. Historical numbered scripts have absolute experiment-path assumptions, dependencies that are not fully pinned, and missing model/data assets. The archived Step 205 script has legacy model defaults; do not cite it as the source of the supplied SUTRADHAR-versus-Qwen2.5 scores. A rerun must record the actual SUTRADHAR checkpoint and Qwen2.5 model identifiers and hashes.
