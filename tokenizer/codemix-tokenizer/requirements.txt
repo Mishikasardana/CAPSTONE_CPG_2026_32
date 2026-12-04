@@ -1,0 +1,4 @@
+datasets==5.0.1
+pandas==3.0.5
+regex==2026.7.19
+tokenizers==0.23.1
