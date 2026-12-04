@@ -24,16 +24,16 @@ All measurements below are **reported from the user's DGX/Windows terminal outpu
 | 199–200 | Compiled C++ MKL tiled | 2/2 then 8/8, zero reported logit diff | Separate shared library, transient dense tiles |
 | 201 | Compiled MKL EOS + RAM | PASS, load 0.95s, forward 11.69s, ~1.05 GiB peak on DGX | Short test only |
 | 202–203 | Windows setup + smoke | PASS, 2 generated IDs; peak working set 915,582,976 bytes | Laptop i5-12450H, 7.67 GiB RAM |
-| 205 | Matched Qwen2.5/Qwen3.5 conversations | 12/12 responses each; 0 execution errors | Qwen3.5 quality stronger but slower |
-| 206–207 | SUTRADHAR-branded demo | Built and run; UI edits | Underlying Qwen model disclosed in docs |
+| 205 | SUTRADHAR/Qwen2.5 generation comparison | 12/12 responses each; 0 execution errors | SUTRADHAR backend; Qwen2.5 comparator; model-assisted scores and slower SUTRADHAR throughput |
+| 206–207 | SUTRADHAR conversation demo | Built and run; UI edits | Supplied generation report identifies SUTRADHAR as backend; UI source and launchers were later removed |
 | 208c | Original tokenizer serialization | 32k IDs, BOS=0 EOS=1 PAD=2 PASS | Behavioral round-trip not verified |
 | 208 | Windows 64-row MKL vs DGX dense | 0/8 strict | Cross-platform numerical issue |
 | 209 | Windows local 64-row vs Windows dense | 0/1 strict | Tile-shape difference |
 | 210–211 | Windows full-row MKL vs Windows dense | 1/1 then 8/8 PASS, zero reported logit diff | Full-row temporary reconstruction diagnostic |
 | 212 | Windows group-4 LUT isolated | 3/3 arithmetic PASS | Compiled DLL |
 | 213 | Windows group-4 LUT full model | 0/2 strict | Not validated T-MAC; retain failure |
-| 214b | Live demo stability | 3/3 EN/HI/PA PASS, 94 memory samples | 3.01 GiB sum working sets Qwen + UI only |
-| 215 | Model-assisted multilingual review | Qwen3.5 preferred 9/12, Qwen2.5 1/12, 2 ties | Not human blind scoring |
+| 214b | Live demo stability | 3/3 EN/HI/PA PASS, 94 memory samples | 3.01 GiB summed working sets for the SUTRADHAR + UI process group; not model-only memory |
+| 215 | Model-assisted multilingual review | SUTRADHAR preferred 9/12, Qwen2.5 1/12, 2 ties | SUTRADHAR is the reported backend; no human-blind scoring |
 
 ## Post-import coverage note
 
