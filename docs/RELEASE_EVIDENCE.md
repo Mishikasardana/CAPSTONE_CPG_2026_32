@@ -40,7 +40,7 @@
 
 ## Private repository checklist
 
-Stage whitelisted `.py`, `.cpp`, `.ps1`, `.html`, and documentation only. Include the *actual* locally edited UI and the corrected Step 210/212/213/214 source files, preserving failed reports in documentation. Review code for tokens, credentials, internal addresses and confidential patent materials before committing. Do **not** include trained checkpoints, GGUF weights, full datasets, raw conversation logs, model-key mappings or private scores. Keep the repository private unless release rights are explicitly approved. Do not assert that a repository has been created or pushed until confirmed.
+Stage whitelisted research `.py`, `.cpp`, `.ps1`, and documentation only. The browser UI source is not part of this checkout. Include the corrected Step 210/212/213/214 source files and preserve failed reports in documentation. Review code for tokens, credentials, internal addresses and confidential patent materials before committing. Do **not** include trained checkpoints, GGUF weights, full datasets, raw conversation logs, model-key mappings or private scores. Keep the repository private unless release rights are explicitly approved. Do not assert that a repository has been created or pushed until confirmed.
 
 ## Suggested release wording
 
