@@ -15,7 +15,7 @@ This is a source-only snapshot with historically numbered scripts. **It is not a
 - `experiments/dgx/`: selected older numerical diagnostic/CPU reference scripts from the first source archive.
 - `experiments/windows/`: original Windows parity, tokenizer, group-4 LUT and stability scripts.
 - `src/`: model/packed inference/kernel source snapshots. Some C++ requires MKL include/lib configuration.
-- `demo/`: SUTRADHAR-branded Qwen3.5 GGUF UI, separate from the research model. The launcher may expect the original Windows project directory layout.
+- `experiments/conversation/`: historical Qwen GGUF comparison scripts. These evaluate separate models and do not run SUTRADHAR weights.
 
 ## 3. Asset requirements
 
@@ -26,7 +26,7 @@ Do not put model checkpoints/data inside Git. The original packed artifact is 94
 - DGX compiled 64-row MKL 8/8 strict matches **DGX local** dense reference. Windows full-row MKL 8/8 strict matches **Windows local** dense reference.
 - Do **not** use DGX golden logits as proof of Windows parity: cross-platform comparison failed 0/8, including greedy mismatch in two cases.
 - The Windows group-4 LUT DLL passed isolated tests 3/3, but full-model strict numerical parity failed 0/2. Keep the successful MKL oracle separate from the experimental LUT.
-- Original SUTRADHAR 1.039B weights are **not loaded in the browser chat UI**. The Qwen GGUF demo has its own model licenses and evaluations.
+- The historical browser demo used Qwen3.5-4B for conversation and displayed separate SUTRADHAR smoke-test evidence. Its UI source and launchers have been removed. Keep the Qwen results separate from SUTRADHAR model results.
 
 ## 5. Inspect remaining DGX report files without copying sensitive data
 
