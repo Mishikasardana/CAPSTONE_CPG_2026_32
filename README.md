@@ -104,7 +104,7 @@ The report's preference totals are 9 SUTRADHAR wins, 1 Qwen2.5 win, and 2 ties. 
 | dgx_workspace/external_sources | Imported GPU evaluation, provenance, and audit scripts |
 | experiments/dgx | Selected numerical diagnostics and reference scripts |
 | experiments/windows | Windows parity, tokenizer, lookup-table, and stability experiments |
-| experiments/conversation | Historical Qwen comparison scripts |
+| experiments/conversation | Archived conversation experiment source; see the quality report for the supplied comparison's model attribution |
 | docs | Methodology, results, limitations, report coverage, and source manifests |
 | scripts | Collection, inventory, validation, and Windows staging utilities |
 
@@ -120,7 +120,7 @@ The reported packed checkpoint SHA-256 is 8cedeff3e84d52c0c6528740c69a621f352001
 
 - This repository is a source and evidence archive, not a turnkey training package.
 - The 97 DGX numerical reports were summarized into aggregate evidence. The raw reports are excluded, and report extraction is not an independent audit.
-- The 12-prompt SUTRADHAR/Qwen2.5 generation comparison was model-assisted. Its report has no human ratings, and its selected/reference labels are attributed according to the project clarification.
+- The 12-prompt SUTRADHAR/Qwen2.5 generation comparison was model-assisted. Its report has no human ratings, and its selected/reference labels are attributed according to the project clarification. The archived conversation script retains legacy model defaults and is not the source or rerun protocol for these scores.
 - Tokenizer special-token IDs are recorded, but behavioral encode/decode testing remains incomplete.
 - Exact DGX/Windows parity was not achieved. Full-model parity also failed for the direct-packed and lookup-table paths.
 - Data provenance, possible evaluation overlap, complete seed/configuration lineage, and redistribution rights require review beyond the included source.
