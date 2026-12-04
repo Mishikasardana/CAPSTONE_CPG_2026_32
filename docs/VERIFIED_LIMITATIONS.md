@@ -13,9 +13,9 @@
 | Windows dense vs DGX dense | 0/8 strict passes; two greedy mismatches | Cross-platform FP32 numerical reproducibility not achieved |
 | Tokenizer ID map | 32,000; BOS 0, EOS 1, PAD 2 on Windows | Behavioral round-trip remains untested |
 | Experimental group-4 LUT arithmetic | 3/3 synthetic tests pass | 0/2 full-model strict equivalence; **not validated T-MAC** |
-| Live UI health | English/Hindi/Punjabi 3/3 HTTP 200, 94 RAM samples | Process group includes Qwen and UI only, NOT concurrent SUTRADHAR research inference |
+| Live UI health | English/Hindi/Punjabi 3/3 HTTP 200, 94 RAM samples | SUTRADHAR + UI process group; not isolated model memory or a concurrent research-inference measurement |
 | Live UI RAM | Peak summed working sets 3,232,878,592 bytes (3.01 GiB) | Summed working sets can double-count shared pages |
-| Conversation quality | 12-prompt, 24-output **model-assisted** review prefers Qwen3.5 in 9, Qwen2.5 in 1, 2 ties | No human blind ratings; truncation at 160 tokens; Roman Punjabi remains weak |
+| Conversation quality | 12-prompt, 24-output **model-assisted** review prefers SUTRADHAR in 9, Qwen2.5 in 1, 2 ties | No human-blind ratings; truncation at 160 tokens; Roman Punjabi remains weak |
 
 ### Unfinished work
 
@@ -25,4 +25,4 @@
 - Human-blinded multilingual evaluation if required by capstone assessment.
 - Final licenses, patent-disclosure review, source-secret audit, private GitHub repository creation and push.
 
-**Disclosure:** Qwen3.5-4B powers the SUTRADHAR-branded conversational demo. This chat quality is not evidence of SUTRADHAR checkpoint conversational ability.
+**Disclosure:** The supplied generation report identifies SUTRADHAR as the conversational backend and Qwen2.5-1.5B-Instruct as the comparator. The model-assisted result applies only to this 12-prompt configuration and is not human-blind evidence.
