@@ -54,10 +54,6 @@ CPU studies compare matrix-level outputs, full-model last-token logits, greedy t
 
 The direct-packed and group-4 lookup-table implementations retain failed full-model parity results. The compiled tiled and full-row MKL paths use temporary floating-point reconstruction for arithmetic, so their results must not be attributed to a native packed ternary kernel.
 
-### Historical conversational comparison
-
-The removed browser demonstration used Qwen3.5-4B Q4_K_M through llama.cpp for conversation and displayed separate SUTRADHAR smoke-test evidence. Its replies were Qwen generations, not SUTRADHAR generations. The archived 12-prompt comparison and its model-assisted scores evaluate Qwen models and provide no SUTRADHAR conversational-quality result.
-
 ## Selected results
 
 These values come from supplied execution logs and report-derived summaries. They were not rerun while preparing this README.
@@ -78,10 +74,25 @@ These values come from supplied execution logs and report-derived summaries. The
 
 The full report-based tables are in [DGX evidence and results](docs/DGX_EVIDENCE_RESULTS_220.md). CPU implementation results and evidence grades are summarized in [results at a glance](docs/RESULTS_AT_A_GLANCE.md) and [verified limitations](docs/VERIFIED_LIMITATIONS.md).
 
-## Separate Qwen comparison
+## SUTRADHAR and Qwen2.5 generation comparison
 
-The historical Windows conversation experiment compared Qwen3.5-4B Q4_K_M with Qwen2.5-1.5B-Instruct Q4_K_M on 12 prompts across English, Hindi, Punjabi, Hinglish, Romanized Hindi, and Romanized Punjabi. A single model-assisted review preferred Qwen3.5 on 9 prompts, Qwen2.5 on 1, and recorded 2 ties. Mean response times were 22.46 seconds and 6.58 seconds, respectively. This small, model-assisted comparison is not a human-blinded study and does not measure SUTRADHAR conversational quality. The Qwen interface source and launchers have been removed from this repository.
+The supplied generation report covers 12 prompts, with two prompts in each of six language or script groups: English, Hindi (Devanagari), Punjabi (Gurmukhi), Hinglish, Romanized Hindi, and Romanized Punjabi. Per your clarification, the report's “selected backend” is SUTRADHAR and its “reference backend” is Qwen2.5-1.5B-Instruct. Both were run as CPU-only GGUF Q4_K_M models through llama.cpp with temperature 0, seed 2052026, a 160-token output limit, 8 threads, 2,048-token context, and thinking disabled.
 
+| Measure | SUTRADHAR | Qwen2.5-1.5B-Instruct |
+|---|---:|---:|
+| Aggregate rubric score | 111/144 | 47/144 |
+| Correctness | 33/48 | 13/48 |
+| Language adherence | 46/48 | 23/48 |
+| Helpfulness | 32/48 | 11/48 |
+| Model-assisted preference | 9/12 prompts | 1/12 prompts |
+| Ties |  | 2/12 prompts |
+| Mean response latency | 22.46 s | 6.58 s |
+| Mean per-prompt generation throughput | 4.17 tokens/s | 17.74 tokens/s |
+| Outputs reaching the 160-token limit | 5/12 | 5/12 |
+
+The report's preference totals are 9 SUTRADHAR wins, 1 Qwen2.5 win, and 2 ties. The reported rubric scores are aggregated across all 12 prompts. These results describe this prompt set and configuration; they do not establish broad multilingual quality or general model superiority. The report records both systems failing the Roman Punjabi subtraction prompt.
+
+**Evaluation limitation:** rubric scoring and preference were produced by a model-assisted review. The blind human score sheet in the report is blank, so there are no independent human ratings. The report labels the systems only as “selected backend” and “reference backend”; the SUTRADHAR/Qwen2.5 attribution above follows your clarification. These are generation results, separate from the selected-text language-model BPB comparison reported above.
 ## Repository layout
 
 | Path | Contents |
@@ -109,7 +120,7 @@ The reported packed checkpoint SHA-256 is 8cedeff3e84d52c0c6528740c69a621f352001
 
 - This repository is a source and evidence archive, not a turnkey training package.
 - The 97 DGX numerical reports were summarized into aggregate evidence. The raw reports are excluded, and report extraction is not an independent audit.
-- Human-blinded multilingual quality results for SUTRADHAR are not available in this snapshot. The archived 12-prompt conversation assessment was model-assisted and evaluated Qwen models.
+- The 12-prompt SUTRADHAR/Qwen2.5 generation comparison was model-assisted. Its report has no human ratings, and its selected/reference labels are attributed according to the project clarification.
 - Tokenizer special-token IDs are recorded, but behavioral encode/decode testing remains incomplete.
 - Exact DGX/Windows parity was not achieved. Full-model parity also failed for the direct-packed and lookup-table paths.
 - Data provenance, possible evaluation overlap, complete seed/configuration lineage, and redistribution rights require review beyond the included source.
