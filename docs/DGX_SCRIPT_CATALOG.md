@@ -123,6 +123,6 @@ Diagnostic screening and decontamination methodologies; source files alone are n
 - Script 119 identifies a paired v3-control/v4-experimental 100-step trial from a shared model/optimizer state; source equality does not imply the reported CE difference generalizes.
 - Script 125 generates a **candidate** length-matched pack; candidate status and rights gates remain material.
 - Some historical script docstrings are stale; for example, the file named `133_continue_sutradhar_v6_provisional_5000step_v1.py` begins with a copied Step 130 pilot description. Preserve the source intact and rely on the actual constants/implementation when analyzing its role.
-- GPU Qwen baselines in the imported DGX scripts are distinct from the Windows Qwen3.5 branded conversational demo.
+- GPU Qwen baselines in the imported DGX scripts are distinct evaluations; the supplied Windows conversational report compares SUTRADHAR generation against Qwen2.5. Do not combine these generation scores with GPU BPB or training metrics.
 - The script for a blind human-rating packet creates a scoring template; it does **not** mean human scores were collected.
 - Paths may refer to private evaluation data, training materials, model licenses, or inaccessible upstream checkpoints. None are included.
