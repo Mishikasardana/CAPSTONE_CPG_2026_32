@@ -22,7 +22,7 @@ The archive records **multiple distinct experimental lineages**, not one continu
 - `external_sources/147`–`203`: checkpoint/inference export, extended validation, V4/V6 paired comparisons, strict passage matching, variable-length evaluation, BF16 controls, BPB, bootstrap and internal/Qwen comparison methodology.
 - `external_sources/237`, `253`, `sutradhar_255`–`272`: GPU runtime soak, multilingual generation, matched baselines, forced choice, synthetic train/distill/precision ablations, checkpoint selection and packed-weight exception impact.
 - The import includes **26 benchmark/evaluation scripts but not their raw report JSON, model outputs, scores or sample-level data**. Repository tables therefore include only numbers independently available from prior supplied user console logs.
-- The DGX evaluation against a separately downloaded **Qwen2.5 base** is not the Windows Qwen3.5 GGUF chat assessment. Do not merge their quantitative results or labels.
+- The DGX evaluation against a separately downloaded **Qwen2.5 base** is a BPB evaluation, distinct from the Windows SUTRADHAR-versus-Qwen2.5 GGUF generation assessment. Do not merge their metrics or evaluation labels.
 
 ## 4. Rights and contamination checks
 
@@ -34,7 +34,7 @@ The archive records **multiple distinct experimental lineages**, not one continu
 
 - Original model + packed ternary storage, direct-packed C++, tiled-MKL and full-row MKL numerical-oracle paths are documented in `docs/RESULTS_AT_A_GLANCE.md`.
 - Step 212's group-4 LUT passed isolated arithmetic tests but Step 213 full-model logits failed, so this source is explicitly **experimental** and not an official T-MAC system.
-- Windows laptop deployment and browser demonstration are different tracks; the latter calls the Qwen3.5 GGUF conversational engine.
+- Windows laptop deployment and the former browser demonstration are separate from DGX training. The supplied conversation report identifies SUTRADHAR as the generation backend and Qwen2.5 as its comparator.
 
 ## Reproducibility requirements and missing raw evidence
 
