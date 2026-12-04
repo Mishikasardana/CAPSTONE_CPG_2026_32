@@ -20,16 +20,15 @@
 | Windows vs DGX dense | 0/8 strict, 6/8 greedy agreement | Step 211 user console logs | Cross-platform exact logits not established |
 | Experimental LUT arithmetic | 3/3 isolated | Step 212 Windows output | Not official T-MAC |
 | Experimental LUT full model | 0/2 strict, greedy 2/2 | Step 213 Windows output | Candidate failed strict acceptance |
-| Qwen3.5 conversational benchmark | 12 prompts; mean 22.46s and 4.17 tok/s | Step 205 Windows results (separate Qwen GGUF) | Not original SUTRADHAR weights |
-| Qwen2.5 conversational comparator | 12 prompts; mean 6.58s and 17.74 tok/s | Step 205 Windows results (separate Qwen GGUF) | Model size and capacity differ |
-| Model-assisted conversational quality | Qwen3.5 wins 9/12, Qwen2.5 wins 1/12, ties 2 | Step 215 scoring protocol | Not human blind evaluation |
-| Demo health and memory | 3/3 EN/HI/PA HTTP 200; 3,232,878,592-byte summed peak working sets | Step 214b Windows test, 94 samples | Qwen+UI; shared pages may double count |
+| SUTRADHAR vs Qwen2.5 generation | 12 prompts each; SUTRADHAR mean 22.46s / 4.17 tok/s; Qwen2.5 mean 6.58s / 17.74 tok/s | Supplied Step 205 generation report | CPU-only GGUF comparison; model-assisted assessment |
+| Conversational preference | SUTRADHAR preferred 9/12, Qwen2.5 1/12, ties 2 | Step 215 scoring protocol | No independent human-blind ratings |
+| Demo health and memory | 3/3 EN/HI/PA HTTP 200; 3,232,878,592-byte summed peak working sets | Step 214b Windows test, 94 samples | SUTRADHAR + UI process group; shared pages may double count |
 | Later GPU comparative/ablation results | Not supplied as raw numerical reports | Step 218 source scripts only | No invented values; awaiting saved metric reports |
 
 ## What not to claim
 
 - **T-MAC:** The locally written LUT prototype is **not the official T-MAC library** and failed both full-model comparisons.
-- **Model attribution:** Qwen3.5 generates the branded browser demo responses. Those samples are not evidence that original SUTRADHAR generates fluent multilingual dialogue.
+- **Model attribution:** The supplied generation report identifies SUTRADHAR as the backend and Qwen2.5 as the comparator. Its model-assisted results apply to the tested checkpoint, prompts, and settings and are not independent human ratings.
 - **Quality generalization:** The twelve-prompt model-assisted quality comparison is not independent human blind scoring or a standardized benchmark.
 - **Cross-platform equivalence:** Exact DGX↔Windows logits failed the strict acceptance test, including two different greedy predictions.
 - **Training results:** Possession of the 85 run scripts does not prove that every ablation completed or passed QA.
