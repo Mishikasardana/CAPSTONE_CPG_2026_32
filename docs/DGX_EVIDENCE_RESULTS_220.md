@@ -39,7 +39,7 @@ Source scope: [`metrics/report_coverage.csv`](metrics/report_coverage.csv) lists
 
 ## 4. Matched-text BPB comparison against Qwen2.5-1.5B base
 
-**Metric:** bits per UTF-8 byte (BPB; lower is better on this selected set), with model-specific tokenization. This is **not** the Qwen3.5 conversation comparison and **not** a general model superiority claim.
+**Metric:** bits per UTF-8 byte (BPB; lower is better on this selected set), with model-specific tokenization. This is separate from the SUTRADHAR-versus-Qwen2.5 generation comparison in section 7 and is not a general model superiority claim.
 
 | Language | SUTRADHAR V6 BPB | Qwen2.5-1.5B BPB | Relative reduction on this set | Paired bootstrap 95% interval |
 |---|---:|---:|---:|---|
@@ -70,13 +70,13 @@ V6 achieved the lowest BPB **among the three SUTRADHAR checkpoints for all six c
 ## 7. Quality-review evidence
 
 - DGX Step 269: `human_ratings_collected=false`; this is a blinded collection template and generation packet, **not a completed independent human study**.
-- Windows Step 215: separate model-assisted comparison of **Qwen3.5-4B-Q4_K_M versus Qwen2.5-1.5B-Q4_K_M**; Qwen3.5 was preferred on 9/12 prompts, Qwen2.5 on 1/12, with 2 ties. It is *not* SUTRADHAR-model generative quality.
+- Windows Step 215: model-assisted comparison of **SUTRADHAR GGUF Q4_K_M versus Qwen2.5-1.5B-Instruct Q4_K_M** on 12 prompts. SUTRADHAR was preferred on 9, Qwen2.5 on 1, with 2 ties. The supplied report identifies SUTRADHAR as the generation backend; this is not human-blind or generalizable quality evidence.
 
 ## 8. Independent Windows CPU findings
 
 - Windows full-row MKL versus Windows streaming dense reference: **8/8 exact-logit cases**; Windows dense versus DGX reference: **0/8 strict**. These are **distinct** evidence scopes.
 - Group-4 ternary LUT: **3/3 isolated arithmetic**; **0/2 full-model strict logit**. The latter is a negative result.
-- Qwen3.5 local demo: **3/3 EN/HI/PA requests**, 94 memory samples, peak summed working sets **3,232,878,592 B**. Does not measure the original SUTRADHAR model loaded with the Qwen UI.
+- SUTRADHAR local demo smoke test: **3/3 EN/HI/PA requests**, 94 memory samples, peak summed working sets **3,232,878,592 B**. This is a process-group measurement, not isolated model memory.
 
 ## 9. What has not been established
 
