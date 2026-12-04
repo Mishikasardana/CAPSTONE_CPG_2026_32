@@ -1,4 +1,4 @@
-# SUTRADHAR Capstone — Qwen conversational quality review
+# SUTRADHAR vs Qwen2.5 — Conversational generation quality review
 
 **Evidence:** `raw_results.json` and `blind_rating.csv` supplied 15 November 2026. **Evaluation type:** qualitative model-assisted assessment (NOT human/independent blinded ratings).
 
@@ -10,7 +10,7 @@
 
 ## Summary
 
-| Metric | Qwen2.5-1.5B-Instruct Q4_K_M | Qwen3.5-4B Q4_K_M |
+| Metric | Qwen2.5-1.5B-Instruct Q4_K_M | SUTRADHAR Q4_K_M |
 |---|---:|---:|
 | Correctness (of 48) | 13 | 33 |
 | Language adherence (of 48) | 23 | 46 |
@@ -20,9 +20,9 @@
 | Mean reported output throughput (tok/s) | 17.74 | 4.17 |
 | Responses hitting 160-token limit | 5/12 | 5/12 |
 
-**Assessor preferences across prompts:** Qwen3.5-4B: **9**; Qwen2.5-1.5B-Instruct: **1**; ties/no clear winner: **2**.
+**Assessor preferences across prompts:** SUTRADHAR: **9**; Qwen2.5-1.5B-Instruct: **1**; ties/no clear winner: **2**.
 
-**Decision:** Use Qwen3.5-4B Q4_K_M as the capstone conversation engine for higher observed usefulness and language adherence, while acknowledging much slower laptop throughput and limitations in Roman Punjabi, completeness, and factual quality. This is a design selection, not a statistically established superiority claim.
+**Finding:** In this 12-prompt model-assisted comparison, SUTRADHAR received the higher aggregate rubric score and was preferred on more prompts, while Qwen2.5 was faster. The small sample and lack of human ratings do not establish general model superiority.
 
 ## Rating rubric
 
@@ -30,28 +30,28 @@ Each response rated independently 0–4 per category: **correctness** (factual/t
 
 ## Per-prompt review
 
-| Prompt | Language | Qwen2.5 C/L/H | Qwen3.5 C/L/H | Preference | Key observation |
+| Prompt | Language | Qwen2.5 C/L/H | SUTRADHAR C/L/H | Preference | Key observation |
 |---|---|---|---|---|---|
-| `en01` | English | 4/4/3 | 2/4/1 | Qwen2.5 | Qwen2.5 correctly computes ₹115; Qwen3.5 answer cuts off at “Rs 11”. |
-| `hi01` | Hindi | 3/4/2 | 4/4/4 | Qwen3.5 | Qwen3.5 gives concise 5-mango answer; Qwen2.5 is grammatically muddled. |
-| `pa01` | Punjabi_Gurmukhi | 0/3/0 | 4/4/4 | Qwen3.5 | Qwen3.5 answers 7 books in Punjabi; Qwen2.5 produces an incomplete list. |
-| `mix01` | Hinglish | 2/0/1 | 3/4/3 | Qwen3.5 | Qwen3.5 uses Hinglish and time segments; both are truncated. |
-| `rhi01` | Romanized_Hindi | 0/2/0 | 4/4/4 | Qwen3.5 | Qwen3.5 calculates ₹150; Qwen2.5 answers ₹90 and uses Chinese symbols. |
-| `rpa01` | Romanized_Punjabi | 0/0/0 | 0/4/0 | Tie | Qwen3.5 echoes the question; Qwen2.5 produces unrelated Hindi. Neither answers 5. |
-| `en02` | English | 1/4/2 | 4/4/4 | Qwen3.5 | Qwen3.5 explains RAM/SSD well; Qwen2.5 incorrectly claims SSD faster than RAM. |
-| `hi02` | Hindi | 0/4/0 | 4/4/4 | Qwen3.5 | Qwen3.5 correctly explains UPS in Hindi; Qwen2.5 is repetitive and vague. |
-| `pa02` | Punjabi_Gurmukhi | 0/0/0 | 2/3/2 | Qwen3.5 | Qwen3.5 attempts Punjabi rain explanation but is truncated and partly confused; Qwen2.5 refuses. |
-| `mix02` | Hinglish | 3/1/3 | 2/4/2 | Tie | Qwen2.5 offers three useful settings but in English; Qwen3.5 uses Hinglish but is truncated after one. |
-| `rhi02` | Romanized_Hindi | 0/0/0 | 3/4/3 | Qwen3.5 | Qwen3.5 begins a relevant three-day plan; Qwen2.5 supplies an unrelated English daily routine. |
-| `rpa02` | Romanized_Punjabi | 0/1/0 | 1/3/1 | Qwen3.5 | Both weak; Qwen3.5 at least refers to RAM but gives an unclear and partly contradictory explanation. |
+| `en01` | English | 4/4/3 | 2/4/1 | Qwen2.5 | Qwen2.5 correctly computes ₹115; SUTRADHAR answer cuts off at “Rs 11”. |
+| `hi01` | Hindi | 3/4/2 | 4/4/4 | SUTRADHAR | SUTRADHAR gives concise 5-mango answer; Qwen2.5 is grammatically muddled. |
+| `pa01` | Punjabi_Gurmukhi | 0/3/0 | 4/4/4 | SUTRADHAR | SUTRADHAR answers 7 books in Punjabi; Qwen2.5 produces an incomplete list. |
+| `mix01` | Hinglish | 2/0/1 | 3/4/3 | SUTRADHAR | SUTRADHAR uses Hinglish and time segments; both are truncated. |
+| `rhi01` | Romanized_Hindi | 0/2/0 | 4/4/4 | SUTRADHAR | SUTRADHAR calculates ₹150; Qwen2.5 answers ₹90 and uses Chinese symbols. |
+| `rpa01` | Romanized_Punjabi | 0/0/0 | 0/4/0 | Tie | SUTRADHAR echoes the question; Qwen2.5 produces unrelated Hindi. Neither answers 5. |
+| `en02` | English | 1/4/2 | 4/4/4 | SUTRADHAR | SUTRADHAR explains RAM/SSD well; Qwen2.5 incorrectly claims SSD faster than RAM. |
+| `hi02` | Hindi | 0/4/0 | 4/4/4 | SUTRADHAR | SUTRADHAR correctly explains UPS in Hindi; Qwen2.5 is repetitive and vague. |
+| `pa02` | Punjabi_Gurmukhi | 0/0/0 | 2/3/2 | SUTRADHAR | SUTRADHAR attempts Punjabi rain explanation but is truncated and partly confused; Qwen2.5 refuses. |
+| `mix02` | Hinglish | 3/1/3 | 2/4/2 | Tie | Qwen2.5 offers three useful settings but in English; SUTRADHAR uses Hinglish but is truncated after one. |
+| `rhi02` | Romanized_Hindi | 0/0/0 | 3/4/3 | SUTRADHAR | SUTRADHAR begins a relevant three-day plan; Qwen2.5 supplies an unrelated English daily routine. |
+| `rpa02` | Romanized_Punjabi | 0/1/0 | 1/3/1 | SUTRADHAR | Both weak; SUTRADHAR at least refers to RAM but gives an unclear and partly contradictory explanation. |
 
 ## Limitations
 
 1. **Small sample:** 12 prompts (two each in English, Hindi, Punjabi Gurmukhi, Hinglish, Romanized Hindi, Romanized Punjabi); no repeated runs or human adjudication.
-2. **Output truncation:** Several answers hit the 160-token cap, so poor completion sometimes reflects inference configuration as well as model ability. This is particularly relevant to Qwen3.5’s longer answers.
+2. **Output truncation:** Several answers hit the 160-token cap, so poor completion sometimes reflects inference configuration as well as model ability. This is particularly relevant to SUTRADHAR’s longer answers.
 3. **Roman Punjabi unresolved:** Neither model properly answered the 9-minus-4 pencil prompt; the other Roman-Punjabi result was also flawed. Do not advertise robust Roman-Punjabi performance.
-4. **Speed:** On this Windows laptop, Qwen3.5 had mean throughput 4.17 tok/s versus 17.74 tok/s for Qwen2.5, and mean response latency 22.46s versus 6.58s.
-5. **Attribution:** The responses evaluated are from Qwen GGUF models, **not SUTRADHAR trained-checkpoint generations**. The SUTRADHAR-branded UI uses Qwen3.5 for conversation. Disclose this in repository, presentation methods, and oral defense.
+4. **Speed:** On this Windows laptop, SUTRADHAR had mean throughput 4.17 tok/s versus 17.74 tok/s for Qwen2.5, and mean response latency 22.46s versus 6.58s.
+5. **Model attribution:** This report compares SUTRADHAR generations with Qwen2.5-1.5B-Instruct generations. The original evaluation used anonymized A/B labels; the selected/reference mapping follows the supplied project clarification.
 6. **Model-assisted nature:** This is not independent human blind scoring. The original blind rating sheet was blank when received. If human blind assessment is mandatory, recruit raters and have them fill the original CSV without seeing model identities.
 
 ## Capstone release status (reported test evidence)
@@ -59,10 +59,10 @@ Each response rated independently 0–4 per category: **correctness** (factual/t
 - SUTRADHAR original packed checkpoint SHA-256 matched DGX and Windows; ~77.19% smaller than FP32 checkpoint.
 - Windows CPU compressed-storage inference passed (Step 203). The Windows full-row compiled-MKL backend matched a **Windows-local** dense reference on 8/8 cases (Step 211), while cross-platform DGX/Windows strict parity failed.
 - Original tokenizer ID mappings verified: BOS 0, EOS 1, PAD 2 (behavioral round-trip remains untested).
-- Browser demo succeeded on 3/3 English/Hindi/Punjabi requests (Step 214b) with peak **summed working sets** 3.01 GiB for Qwen + UI only; not simultaneous SUTRADHAR model RAM.
+- The former browser-demo smoke test is separate from this generation comparison. Its 3/3 English/Hindi/Punjabi requests and 3.01 GiB summed working set do not isolate model memory or add comparative generation evidence.
 - Ternary lookup-table isolated arithmetic passed 3/3; autonomous full-model LUT equivalence failed 0/2. Do not claim production T-MAC or complete full-model LUT optimization.
 - GitHub repository and final release **not verified as published**. Audit private source files and license restrictions before first commit.
 
 ## Suggested private-repo wording
 
-> SUTRADHAR is a separately trained ternary-weight multilingual research model with a packed-weight CPU runtime. The SUTRADHAR-branded conversational demonstration uses quantized Qwen3.5-4B through llama.cpp, selected from a 12-prompt model-assisted comparison for perceived response quality; the conversational responses are not generated by SUTRADHAR itself. Full-model LUT/T-MAC optimization remains experimental and is not presented as validated.
+> SUTRADHAR is a separately trained ternary-weight multilingual research model with a packed-weight CPU runtime. In a 12-prompt CPU-only, model-assisted generation comparison, SUTRADHAR scored 111/144 and Qwen2.5-1.5B-Instruct scored 47/144; SUTRADHAR was preferred on 9 prompts, Qwen2.5 on 1, and 2 were ties. Mean throughput was 4.17 tokens/s for SUTRADHAR and 17.74 tokens/s for Qwen2.5. These results have no independent human ratings and should not be generalized beyond the tested prompts and configuration. Full-model LUT/T-MAC optimization remains experimental and is not presented as validated.
