@@ -131,3 +131,7 @@ See [training methodology](docs/DGX_TRAINING_METHODOLOGY.md), [multilingual qual
 
 Checkpoints, corpora, token caches, private evaluation prompts, raw generations, and credentials are excluded. This repository snapshot does not grant permission to redistribute model weights, datasets, or third-party materials. No open-source license is granted by the repository. Review source and data rights, confidentiality requirements, and capstone or publication rules before distributing it outside the project.
 
+
+## Continued pretraining, SFT and benchmarks (scripts 300 to 312)
+
+After V6, the model was continued for 24,000 steps on 6.29B tokens (step 101,420), then given two rounds of supervised fine-tuning (final model at step 106,683) and scored against public models with one benchmark script. The trainers, data builders, benchmark harness and results are described in [training after V6](docs/TRAINING_300_312.md), with the CPT operating guide in [CPT runbook](docs/CPT_300_RUNBOOK.md). The code that built the 32,000-token tokenizer and its fertility result are in [tokenizer](tokenizer/README.md).

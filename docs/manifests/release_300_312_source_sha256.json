@@ -1,0 +1,19 @@
+{
+  "source": "/workspace/SUTRADHAR_1B_A100_PHASE1/scripts on the DGX, copied 4 Dec 2026",
+  "files": {
+    "dgx_workspace/scripts/300_sutradhar_cpt.py": "37c52db7fefc5d636724d0cd32fcd325324ca91c2f5fa865e718905413ccf8f3",
+    "dgx_workspace/scripts/301_sft_download.sh": "ecb071d4a7b2bbf063330961423a5e982c682045db7d510133957e842c6542b1",
+    "dgx_workspace/scripts/303_build_sft_data.py": "07707b497f55d13cd6ebf22ffa41ea1dcc82143b7c3ad2e30bd9ddb468ae57d1",
+    "dgx_workspace/scripts/304_sutradhar_sft.py": "27cea01f1555d309d075d107f4e5dc667c0ef4ad2f01d30e5d090c490132e268",
+    "dgx_workspace/scripts/305_eval.py": "b2c2428f3cd50ffc7d994e4ffd669431381783fb1b50759faed495378a5ec081",
+    "dgx_workspace/scripts/305_eval_download.sh": "b8d45a9d590e58316cb3e0aae2793a2c382895f9e71678bf35a91e90829eecdb",
+    "dgx_workspace/scripts/306_models_download.sh": "58ba233ffdbe7337fcdd019f92bcbc1d3c612059047ca490f9c661e9f6144c0a",
+    "dgx_workspace/scripts/306b_models_download.sh": "8fec93b3894deecbe68cc48c2a7a3212a4894c174d2d439eaabcff65c18bab81",
+    "dgx_workspace/scripts/307_run_evals.sh": "4e56f64480de1e2c157011b4b57670c02073336b2d039061a3ab1801c20e6bd7",
+    "dgx_workspace/scripts/308_rerun_evals.sh": "53b426011f60db8be4115332940c7925641fd814350cdda9180f9efd15e59232",
+    "dgx_workspace/scripts/309_build_sft_v2.py": "e92669c485d2340015fbc1263af08f60c0ac153ed7e066568959e7362c49a2eb",
+    "dgx_workspace/scripts/310_sutradhar_sft_v2.py": "0196d1ab942cdbf9003d4b1257556b79d7d1a0b500bfa0cc372805cfd7c3b7eb",
+    "dgx_workspace/scripts/311_eval_sft_v2.sh": "02dad2d940ce889f93f4b7e841b0bea01e96e1e550c043f120c84c1e5f7145e1",
+    "dgx_workspace/scripts/312_eval_sft_v2.sh": "08fa1144e64b60e2a4b3635543a1c13d9f2b80ba8e3bf28a2412c18b87eb49ab"
+  }
+}
